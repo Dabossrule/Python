@@ -47,7 +47,7 @@ def launch_poki():
     time.sleep(2)
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/theot/OneDrive/Desktop/inportant/py4e/Python/images/select_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/monkey/OneDrive/Desktop/inportant/py4e/Python/images/select_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Button clicked!")
