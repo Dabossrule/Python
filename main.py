@@ -25,7 +25,7 @@ def main():
 
 def minecraft_java():
     print("Launching Minecraft Java...")
-    os.startfile('C:/Users/pault/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Prism Launcher.lnk')
+    os.startfile('C:/Users/monkey/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Prism Launcher.lnk')
     time.sleep(2)
     hwnd = win32gui.GetForegroundWindow()
     win32gui.ShowWindow(hwnd, win32con.SW_MAXIMIZE)
