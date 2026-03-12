@@ -24,7 +24,7 @@ def minecraft_bedrock():
     time.sleep(40)
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/pault/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bed_select_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/user/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bed_select_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Select button clicked!")
@@ -35,7 +35,7 @@ def minecraft_bedrock():
     time.sleep(2)
 
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/pault/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bed_launch_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/user/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bed_launch_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Launch button clicked!")
@@ -55,7 +55,7 @@ def minecraft_bedrock():
     time.sleep(40)
 
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/pault/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bedrock_play.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/user/Desktop/Python Hacks/Tool/Launching Bedrock Automaticly/bedrock_play.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Select button clicked!")
