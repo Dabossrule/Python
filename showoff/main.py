@@ -47,7 +47,7 @@ def launch_poki():
     time.sleep(2)
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/monkey/OneDrive/Desktop/inportant/py4e/Python/images/select_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/theoi/OneDrive/Desktop/Python Hacks/Python/images/select_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Button clicked!")
@@ -57,7 +57,7 @@ def launch_poki():
         print(f"Error: {e}")
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/monkey/OneDrive/Desktop/inportant/py4e/Python/images/search_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/theoi/OneDrive/Desktop/Python Hacks/Python/images/search_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Button clicked!")
@@ -84,7 +84,7 @@ def launch_crazy():
     time.sleep(2)
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/monkey/OneDrive/Desktop/inportant/py4e/Python/images/select_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/theoi/OneDrive/Desktop/Python Hacks/Python/images/select_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Button clicked!")
@@ -94,7 +94,7 @@ def launch_crazy():
         print(f"Error: {e}")
     
     try:
-        button_location = pyautogui.locateOnScreen('C:/Users/monkey/OneDrive/Desktop/inportant/py4e/Python/images/search_button.png', confidence=0.8)
+        button_location = pyautogui.locateOnScreen('C:/Users/theoi/OneDrive/Desktop/Python Hacks/Python/images/search_button.png', confidence=0.8)
         if button_location:
             pyautogui.click(button_location)
             print("Button clicked!")
